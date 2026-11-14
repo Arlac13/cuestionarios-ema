@@ -1,0 +1,133 @@
+[
+    {
+        "field_name": "ema1_tipo_dia",
+        "form_name": "ema1_despertar",
+        "field_type": "radio",
+        "field_label": "¡Buenos días! Es momento de completar tu evaluación. \n\n Hoy es un día de trabajo o de descanso?",
+        "select_choices_or_calculations": "0, Descanso | 1, Trabajo",
+        "requiered_field": "y"
+
+    }, 
+    {
+        "field_name": "ema1_calidad_sueño", 
+        "form_name": "ema1_despertar",
+        "field_type": "selection",
+        "field_label": "Pensando en anoche, ¿cómo calificarías tu calidad de sueño? ",
+        "select_choices_or_calculations": "0, Muy bueno | 1, Bastante bueno | 2, Bastante malo | 3, Muy malo",
+        "requiered_field": "y"
+
+    }, 
+    {
+        "field_name": "ema1_horas_sueño", 
+        "form_name": "ema1_despertar",
+        "field_type": "text", 
+        "field_label": "¿Cuántas horas has dormido esta noche? Por ejemplo: 7.30",
+        "text_validation_type_or_show_slider_number": "number"
+
+    },
+    {
+        "field_name": "ema1_energia", 
+        "form_name":"ema1_despertar",
+        "field_type": "slider",
+        "field_label": "En este momento ¿cuánta energía tienes? <br><br><img src='URL GITHUB', width ='100%>",
+        "select_choices_or_calculations": "1, Mínima (1) | 3, Media (3) | 5, Máxima (5)", 
+        "text_validation_type_or_show_slider_number": "y",
+        "requiered_field": "y"
+
+
+    }, 
+    {
+        "field_name": "ema1_estres", 
+        "form_name":"ema1_despertar",
+        "field_type": "slider",
+        "field_label": "En este momento ¿cuánto estrés sientes?",
+        "select_choices_or_calculations":  "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho", 
+        "requiered_field": "y"
+
+
+    }, 
+    {
+        "field_name": "ema1_grado_disgusto",
+        "form_name":"ema1_despertar",
+        "field_type":"slider",
+        "field_label":"Ahora mismo, en que grado te sientes: \n\n Disgustado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+
+    },
+    {
+        "field_name": "ema1_grado_enfado",
+        "form_name":"ema1_despertar",
+        "field_type":"slider",
+        "field_label":"Enfadado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+
+    },
+    {
+        "field_name": "ema1_grado_despejado",
+        "form_name":"ema1_despertar",
+        "field_type":"slider",
+        "field_label":"Despejado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    },
+    {
+        "field_name": "ema1_grado_verguenza",
+        "form_name":"ema1_despertar",
+        "field_type":"slider",
+        "field_label":"Avergonzado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema1_grado_inspirado",
+        "form_name":"ema1_despertar",
+        "field_type":"slider",
+        "field_label":"Inspirado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema1_grado_nervios",
+        "form_name":"ema1_despertar",
+        "field_type":"slider",
+        "field_label":"Nervioso/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema1_grado_decidido",
+        "form_name":"ema1_despertar",
+        "field_type":"slider",
+        "field_label":"Decidido/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema1_grado_atento",
+        "form_name":"ema1_despertar",
+        "field_type":"slider",
+        "field_label":"Atento/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema1_grado_temor",
+        "form_name":"ema1_despertar",
+        "field_type":"slider",
+        "field_label":"Temeroso/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema1_grado_activo",
+        "form_name":"ema1_despertar",
+        "field_type":"slider",
+        "field_label":"Activo/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        
+        "field_name": "ema1_dolor", 
+        "form_name": "ema1_despertar",
+        "field_type": "selection",
+        "field_label": "En este momento ¿sientes dolor o malestar físico?",
+        "select_choices_or_calculations": "0, Nada | 1, Un poco | 2, Mucho ",
+        "requiered_field": "y"
+
+    }
+    
+
+]

@@ -1,0 +1,175 @@
+[
+    {
+
+        "field_name": "ema4_tipo_dia",
+        "form_name": "ema4_noche",
+        "field_type": "radio",
+        "field_label": "Hoy es un día de: ",
+        "select_choices_or_calculations": "0, Descanso | 1, Trabajo",
+        "requiered_field": "y"
+    },
+    {
+        "field_name": "ema4_estres", 
+        "form_name":"ema4_noche",
+        "field_type": "slider",
+        "field_label": "En este momento, ¿cuánto estrés sientes?",
+        "select_choices_or_calculations":  "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho", 
+        "requiered_field": "y"
+    }, 
+
+    {
+        "field_name": "ema4_grado_disgusto",
+        "form_name":"ema4_noche",
+        "field_type":"slider",
+        "field_label":"Ahora mismo, en que grado te sientes: \n\n Disgustado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+
+    },
+    {
+        "field_name": "ema4_grado_enfado",
+        "form_name":"ema4_noche",
+        "field_type":"slider",
+        "field_label":"Enfadado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+
+    },
+    {
+        "field_name": "ema4_grado_despejado",
+        "form_name":"ema4_noche",
+        "field_type":"slider",
+        "field_label":"Despejado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    },
+    {
+        "field_name": "ema4_grado_verguenza",
+        "form_name":"ema4_noche",
+        "field_type":"slider",
+        "field_label":"Avergonzado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema4_grado_inspirado",
+        "form_name":"ema4_noche",
+        "field_type":"slider",
+        "field_label":"Inspirado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema4_grado_nervios",
+        "form_name":"ema4_noche",
+        "field_type":"slider",
+        "field_label":"Nervioso/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema4_grado_decidido",
+        "form_name":"ema4_noche",
+        "field_type":"slider",
+        "field_label":"Decidido/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema4_grado_atento",
+        "form_name":"ema4_noche",
+        "field_type":"slider",
+        "field_label":"Atento/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema4_grado_temor",
+        "form_name":"ema4_noche",
+        "field_type":"slider",
+        "field_label":"Temeroso/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema4_grado_activo",
+        "form_name":"ema4_noche",
+        "field_type":"slider",
+        "field_label":"Activo/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    },
+    {
+        "field_name": "ema4_energia", 
+        "form_name":"ema4_noche",
+        "field_type": "slider",
+        "field_label": "En este momento ¿cuánta energía tines?",
+        "select_choices_or_calculations": "1, Minima (1) | 3, Media (3) | 5, Maxima (5)", 
+        "text_validation_type_or_show_slider_number": "y",
+        "requiered_field": "y"
+
+    },
+    {
+        
+        "field_name": "ema4_act_fisica",
+        "form_name":"ema4_noche",
+        "field_type":"slider",
+        "field_label":"Si piensas en el día de hoy, en qué grado tus actividades de ocio y/o tiempo libre: \n\n 1. Incluyeron actividad física vigorosa ",
+        "select_choices_or_calculations": "1, Nada en absoluto | 2, Poco | 3, Moderadamente | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        
+        "field_name": "ema4_comunicacion",
+        "form_name":"ema4_noche",
+        "field_type":"slider",
+        "field_label":"2. Implicaron comunicación con otras personas",
+        "select_choices_or_calculations": "1, Nada en absoluto | 2, Poco | 3, Moderadamente | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        
+        "field_name": "ema4_creatividad",
+        "form_name":"ema4_noche",
+        "field_type":"slider",
+        "field_label":"3. Te permitieron ser creativo/a ",
+        "select_choices_or_calculations": "1, Nada en absoluto | 2, Poco | 3, Moderadamente | 4, Bastante | 5, Mucho"
+    },
+    {
+        
+        "field_name": "ema4_esfuerzo_mental",
+        "form_name":"ema4_noche",
+        "field_type":"slider",
+        "field_label":"4. Requirieron esfuerzo mental",
+        "select_choices_or_calculations": "1, Nada en absoluto | 2, Poco | 3, Moderadamente | 4, Bastante | 5, Mucho"
+    },
+    {
+        
+        "field_name": "ema4_filosofia",
+        "form_name":"ema4_noche",
+        "field_type":"slider",
+        "field_label":"5. Incluyeron contenidos o temas de carácter espiritual, como el sentido de la vida, la muerte o la religión",
+        "select_choices_or_calculations": "1, Nada en absoluto | 2, Poco | 3, Moderadamente | 4, Bastante | 5, Mucho"
+    },
+    {
+        
+        "field_name": "ema4_tecnologia",
+        "form_name":"ema4_noche",
+        "field_type":"slider",
+        "field_label":"6. Se realizaron a través de dispositivos digitales, como teléfono móvil, ordenador o tablet",
+        "select_choices_or_calculations": "1, Nada en absoluto | 2, Poco | 3, Moderadamente | 4, Bastante | 5, Mucho"
+    },
+    {
+        
+        "field_name": "ema4_entorno_natural",
+        "form_name":"ema4_noche",
+        "field_type":"slider",
+        "field_label":"7. Se llevaron a cabo en un entorno natural, por ejemplo, entre plantas o en espacios con vegetación",
+        "select_choices_or_calculations": "1, Nada en absoluto | 2, Poco | 3, Moderadamente | 4, Bastante | 5, Mucho"
+    },
+    {
+        "field_name": "ema4_desconexion", 
+        "form_name": "ema4_noche",
+        "field_type": "selection",
+        "field_label": "Hoy he sido capaz de desconectar de mi trabajo",
+        "select_choices_or_calculations": "  1, En absoluo | 2, Un poco | 3, Moderadamente | 4, Bastante | 5, Mucho",
+        "requiered_field": "y"
+
+    },
+    {
+        "field_name": "ema4_estres_mañana",
+        "form_name":"ema4_noche",
+        "field_type":"slider",
+        "field_label":" ¿Cómo de estresante esperas que sea el día de mañana?",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho",
+        "requiered_field": "y"
+    }
+]

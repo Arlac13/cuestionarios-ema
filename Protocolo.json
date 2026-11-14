@@ -1,0 +1,120 @@
+{
+    "protocols": [
+        {
+            "name": "Evaluacón de la mañana",
+            "questionnaire": {
+                "repository": "URL DEL GITHUB",
+                "name": "EMA1_despertar", 
+                "avsc": "questionnaire"
+            }, 
+            "protocol": {
+                "tipeFrame": {
+                    "repeat": 14, 
+                    "unit": "day"
+                }, 
+                "clinicalProtocol": {
+                    "repeatAfter": 1,
+                    "unit":"day"
+                }, 
+                "notification": {
+                    "tipe": "06:30",
+                    "random": false
+                }, 
+                "completationWindow": "02:30", 
+                "canGoBack": true,
+                "reminders":{
+                    "repeat": 2,
+                    "unit": "hour",
+                    "interval": 1
+                }
+            }
+        }, 
+        {
+            "name": "Evaluación del medio día", 
+            "questionnaire": {
+                "repository": "URL DEL GITHUB",
+                "name": "EMA2_medio_dia",
+                "avsc": "questionnaire"
+            }, 
+            "protocol":{
+                "timeFrame": {
+                    "repeat": 14,
+                    "unit": "day"
+                }, 
+                "clinicalProtocol": {
+                    "repeatAfter":1,
+                    "unit": "day"
+                }, 
+                "notification": {
+                    "time": "11:00", 
+                    "random": false
+                },
+                "completationWindow": "02:00",
+                "canGoBack": true,
+                "reminders": {
+                    "repeat":1,
+                    "unit":"hour",
+                    "interval": 1
+                }
+            }
+        }, 
+        {
+            "name": "Evaluación de la tarde",
+            "questionnaire": {
+                "repository": "URL_DEL_REPOSITORIO",
+                "name": "EMA3_tarde",
+                "avsc": "questionnaire"
+            }, 
+            "protocol": {
+                "timeFrame": {
+                    "repeat": 14,
+                    "unit":"day"
+                }, 
+                "clinicalProtocol": {
+                    "repeatAfter": 1,
+                    "unit": "day"
+                },
+                "notification": {
+                    "time": "16:00",
+                    "random": false
+                }, 
+                "completationWindow": "02:00",
+                "canGoBack": true,
+                "reminders": {
+                    "repeat": 1,
+                    "unit": "hour",
+                    "interval": 1
+                }
+            }
+        }, 
+        {
+            "name": "Evaluación final del día",
+            "questionnaire": {
+                "repository":"URL DEL GITHUB",
+                "name": "EMA4_noche",
+                "avsc": "questionnaire"
+            },
+            "protocol": {
+                "timeFrame":{
+                    "repeat": 14,
+                    "unit": "day"
+                },
+                "clinicalProtocol":{
+                    "repeatAfter": 1,
+                    "unit": "day"
+                }, 
+                "notification": {
+                    "time":"21:00",
+                    "random": false
+                }, 
+                "completationWindow": "03:00",
+                "canGoBack": true,
+                "reminders": {
+                    "repeat": 2,
+                    "unit": "hour", 
+                    "interval": 1
+                }
+            }
+        }
+    ]
+}

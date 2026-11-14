@@ -1,0 +1,166 @@
+[
+    {
+
+        "field_name": "ema3_tipo_dia",
+        "form_name": "ema3_tarde",
+        "field_type": "radio",
+        "field_label": "Hoy es un día de: ",
+        "select_choices_or_calculations": "0, Descanso | 1, Trabajo",
+        "requiered_field": "y",
+        "branching_logic": ""
+    },
+    {
+        "field_name": "ema3_ambiente_trabajo",
+        "form_name":"ema3_tarde",
+        "field_type":"selection",
+        "field_label":"¿Sientes que hoy había un buen ambiente en el trabajo?",
+        "select_choices_or_calculations": "0, En absoluto | 1, Un poco | 2, Moderadamente | 3, Bastante | 4, Mucho", 
+        "branching_logic": "1"
+    }, 
+    {
+        "field_name": "ema3_trabajo_ahora",
+        "form_name":"ema3_tarde",
+        "field_type":"radio",
+        "field_label":"¿Sientes que hoy había un buen ambiente en el trabajo?",
+        "select_choices_or_calculations": "0, No | 1, Si ", 
+        "branching_logic": "1"
+    }, 
+    {
+        "field_name": "ema3_estres", 
+        "form_name":"ema3_tarde",
+        "field_type": "slider",
+        "field_label": "En este momento, ¿cuánto estrés sientes?",
+        "select_choices_or_calculations":  "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho", 
+        "requiered_field": "y"
+    }, 
+    {
+        "field_name": "ema3_grado_disgusto",
+        "form_name":"ema3_tarde",
+        "field_type":"slider",
+        "field_label":"Ahora mismo, en que grado te sientes: \n\n Disgustado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+
+    },
+    {
+        "field_name": "ema3_grado_enfado",
+        "form_name":"ema3_tarde",
+        "field_type":"slider",
+        "field_label":"Enfadado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+
+    },
+    {
+        "field_name": "ema3_grado_despejado",
+        "form_name":"ema3_tarde",
+        "field_type":"slider",
+        "field_label":"Despejado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    },
+    {
+        "field_name": "ema3_grado_verguenza",
+        "form_name":"ema3_tarde",
+        "field_type":"slider",
+        "field_label":"Avergonzado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema3_grado_inspirado",
+        "form_name":"ema3_tarde",
+        "field_type":"slider",
+        "field_label":"Inspirado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema3_grado_nervios",
+        "form_name":"ema3_tarde",
+        "field_type":"slider",
+        "field_label":"Nervioso/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema3_grado_decidido",
+        "form_name":"ema3_tarde",
+        "field_type":"slider",
+        "field_label":"Decidido/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema3_grado_atento",
+        "form_name":"ema3_tarde",
+        "field_type":"slider",
+        "field_label":"Atento/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema3_grado_temor",
+        "form_name":"ema3_tarde",
+        "field_type":"slider",
+        "field_label":"Temeroso/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema3_grado_activo",
+        "form_name":"ema3_tarde",
+        "field_type":"slider",
+        "field_label":"Activo/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema3_agotamiento", 
+        "form_name": "ema3_tarde",
+        "field_type": "selection",
+        "field_label": "Hoy me siento emocionalmente agotado/a por mi trabajo",
+        "select_choices_or_calculations": " 0, Nada | 1, Muy poco | 2, Algo | 3, Moderadamente | 4, Bastante | 5, Mucho | 6, Totalmente",
+        "requiered_field": "y"
+
+    }, 
+    {
+        
+        "field_name": "ema3_dolor", 
+        "form_name": "ema3_tarde",
+        "field_type": "selection",
+        "field_label": "En este momento ¿sientes dolor o malestar físico?",
+        "select_choices_or_calculations": "0, Nada | 1, Un poco | 2, Mucho ",
+        "requiered_field": "y"
+
+    }, 
+    {
+
+        "field_name": "ema3_incidencias",
+        "form_name": "ema3_tarde",
+        "field_type": "radio",
+        "field_label": "¿Te ha ocurrido hoy algún contratiempo o evento negativo fuera de lo común?",
+        "select_choices_or_calculations": "0, No | 1, Si",
+        "requiered_field": "y",
+        "branching_logic": ""
+    }, 
+    {
+
+        "field_name": "ema3_tipo_incidente", 
+        "form_name": "ema3_tarde",
+        "field_type": "selection",
+        "field_label": "¿Qué ha pasado?",
+        "select_choices_or_calculations": "1, Incidencia en el aula | 2, Incidencia con un alumno/a  | 3, Incidencia con familias | 4, Incidencia con familias |5, Incidencia con equipo directivo  | 6, Problemas de organización o gestión del centro  |7, Sobrecarga laboral  | 8, Evento personal", 
+        "branching_logic": "1",
+        "requiered_field": "y"
+    }, 
+    {
+        "field_name": "ema3_control_incidencia",
+        "form_name":"ema3_tarde",
+        "field_type":"slider",
+        "field_label":"¿Qué nivel de control has sentido sobre esta situación?",
+        "select_choices_or_calculations": " 1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho", 
+        "branching_logic": "1"
+    }, 
+    {
+        "field_name": "ema3_nivel_malestar",
+        "form_name":"ema3_tarde",
+        "field_type":"slider",
+        "field_label":"¿Qué nivel de malestar te ha generado esta situación?",
+        "select_choices_or_calculations": " 1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho", 
+        "branching_logic": "1"
+    }
+
+
+    
+]

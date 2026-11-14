@@ -1,0 +1,166 @@
+[
+    {
+
+        "field_name": "ema2_tipo_dia",
+        "form_name": "ema2_medio_dia",
+        "field_type": "radio",
+        "field_label": "Hoy es un día de:",
+        "select_choices_or_calculations": "0, Descanso | 1, Trabajo",
+        "requiered_field": "y",
+        "branching_logic": ""
+    },
+    {
+
+        "field_name": "ema2_tarea", 
+        "form_name": "ema2_medio_dia",
+        "field_type": "selection",
+        "field_label": "¿Qué tarea principal estabas realizando antes de este aviso? ",
+        "select_choices_or_calculations": "1, Clase | 2, Tutoría | 3, Administración / burocracia | 4, Reunión de equipo |5, Recreo / vigilancia | 6, Corrección de exámenes o trabajos |7, Preparación de clases | 8, Atención a familias | 9, Atención individual al alumnado | 10, Coordinación docente | 11, Formación | 12, Otras ",
+        "branching_logic": "1",
+        "requiered_field": "y"
+    }, 
+    {
+        "field_name": "ema2_dificultad_tarea", 
+        "form_name": "ema2_medio_dia",
+        "field_type": "selection",
+        "field_label": "¿Qué dificultad tiene para ti esta tarea? ",
+        "select_choices_or_calculations": " | 1, Muy fácil | 2, Fácil | 3, Ni fácil ni difícil | 4, Difícil | 5, Muy Difícil",
+        "branching_logic": "1"
+
+    }, 
+    {
+        "field_name": "ema2_velocidad_tarea",
+        "form_name":"ema2_medio_dia",
+        "field_type":"slider",
+        "field_label":"¿Tienes que hacer esta tarea muy rápido?",
+        "select_choices_or_calculations": "0, En absoluto | 1, Un poco | 2, Moderadamente | 3, Bastante | 4, Mucho", 
+        "branching_logic": "1"
+    }, 
+    {
+        "field_name": "ema2_dificultad_decisiones",
+        "form_name":"ema2_medio_dia",
+        "field_type":"slider",
+        "field_label":"¿Tienes que tomar decisiones difíciles respecto a la tarea?",
+        "select_choices_or_calculations": "0, En absoluto | 1, Un poco | 2, Moderadamente | 3, Bastante | 4, Mucho", 
+        "branching_logic": "1"
+    }, 
+    {
+        "field_name": "ema2_esconder_emociones",
+        "form_name":"ema2_medio_dia",
+        "field_type":"slider",
+        "field_label":"¿Tienes que esconder tus emociones?",
+        "select_choices_or_calculations": "0, En absoluto | 1, Un poco | 2, Moderadamente | 3, Bastante | 4, Mucho", 
+        "branching_logic": "1"
+    },
+
+
+    {
+        "field_name": "ema2_influencia_tarea",
+        "form_name":"ema2_medio_dia",
+        "field_type":"slider",
+        "field_label":"¿Tienes mucha influencia sobre las decisiones que afectan a esta tarea?",
+        "select_choices_or_calculations": "0, En absoluto | 1, Un poco | 2, Moderadamente | 3, Bastante | 4, Mucho", 
+        "branching_logic": "1"
+    },
+    {
+        "field_name": "ema2_apoyo_comp",
+        "form_name":"ema2_medio_dia",
+        "field_type":"slider",
+        "field_label":"¿Tienes ayuda y apoyo de tus compañeros/as?",
+        "select_choices_or_calculations": "0, En absoluto | 1, Un poco | 2, Moderadamente | 3, Bastante | 4, Mucho", 
+        "branching_logic": "1"
+    }, 
+    {
+        "field_name": "ema2_apoyo_superior",
+        "form_name":"ema2_medio_dia",
+        "field_type":"slider",
+        "field_label":"¿Tienes ayuda y apoyo de tu inmediato/a superior?",
+        "select_choices_or_calculations": "0, En absoluto | 1, Un poco | 2, Moderadamente | 3, Bastante | 4, Mucho", 
+        "branching_logic": "1"
+    }, 
+    {
+        "field_name": "ema2_estres", 
+        "form_name":"ema2_medio_dia",
+        "field_type": "slider",
+        "field_label": "En este momento, ¿cuánto estrés sientes?",
+        "select_choices_or_calculations":  "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho", 
+        "requiered_field": "y"
+
+
+    }, 
+    {
+        "field_name": "ema2_grado_disgusto",
+        "form_name":"ema2_medio_dia",
+        "field_type":"slider",
+        "field_label":"Ahora mismo, en que grado te sientes: \n\n Disgustado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+
+    },
+    {
+        "field_name": "ema2_grado_enfado",
+        "form_name":"ema2_medio_dia",
+        "field_type":"slider",
+        "field_label":"Enfadado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+
+    },
+    {
+        "field_name": "ema2_grado_despejado",
+        "form_name":"ema2_medio_dia",
+        "field_type":"slider",
+        "field_label":"Despejado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    },
+    {
+        "field_name": "ema2_grado_verguenza",
+        "form_name":"ema2_medio_dia",
+        "field_type":"slider",
+        "field_label":"Avergonzado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema2_grado_inspirado",
+        "form_name":"ema2_medio_dia",
+        "field_type":"slider",
+        "field_label":"Inspirado/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema2_grado_nervios",
+        "form_name":"ema2_medio_dia",
+        "field_type":"slider",
+        "field_label":"Nervioso/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema2_grado_decidido",
+        "form_name":"ema2_medio_dia",
+        "field_type":"slider",
+        "field_label":"Decidido/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema2_grado_atento",
+        "form_name":"ema2_medio_dia",
+        "field_type":"slider",
+        "field_label":"Atento/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema2_grado_temor",
+        "form_name":"ema2_medio_dia",
+        "field_type":"slider",
+        "field_label":"Temeroso/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }, 
+    {
+        "field_name": "ema2_grado_activo",
+        "form_name":"ema2_medio_dia",
+        "field_type":"slider",
+        "field_label":"Activo/a",
+        "select_choices_or_calculations": "1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho"
+    }
+
+
+
+]
