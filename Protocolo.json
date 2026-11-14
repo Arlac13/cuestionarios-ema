@@ -3,7 +3,7 @@
         {
             "name": "Evaluacón de la mañana",
             "questionnaire": {
-                "repository": "URL DEL GITHUB",
+                "repository": "https://github.com/Arlac13/cuestionarios-ema/blob/main/EMA1_despertar.json",
                 "name": "EMA1_despertar", 
                 "avsc": "questionnaire"
             }, 
@@ -32,7 +32,7 @@
         {
             "name": "Evaluación del medio día", 
             "questionnaire": {
-                "repository": "URL DEL GITHUB",
+                "repository": "https://github.com/Arlac13/cuestionarios-ema/blob/main/EMA2_medio_dia.json",
                 "name": "EMA2_medio_dia",
                 "avsc": "questionnaire"
             }, 
@@ -61,7 +61,7 @@
         {
             "name": "Evaluación de la tarde",
             "questionnaire": {
-                "repository": "URL_DEL_REPOSITORIO",
+                "repository": "https://github.com/Arlac13/cuestionarios-ema/blob/main/EMA3_tarde.json",
                 "name": "EMA3_tarde",
                 "avsc": "questionnaire"
             }, 
@@ -90,7 +90,7 @@
         {
             "name": "Evaluación final del día",
             "questionnaire": {
-                "repository":"URL DEL GITHUB",
+                "repository":"https://github.com/Arlac13/cuestionarios-ema/blob/main/EMA4_noche.json",
                 "name": "EMA4_noche",
                 "avsc": "questionnaire"
             },
