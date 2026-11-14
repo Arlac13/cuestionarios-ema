@@ -93,7 +93,7 @@
         "field_name": "ema4_energia", 
         "form_name":"ema4_noche",
         "field_type": "slider",
-        "field_label": "En este momento ¿cuánta energía tines?",
+        "field_label": "En este momento ¿cuánta energía tines?<br><br><img src='https://github.com/Arlac13/cuestionarios-ema/blob/main/Bateria.png', width ='100%>",
         "select_choices_or_calculations": "1, Minima (1) | 3, Media (3) | 5, Maxima (5)", 
         "text_validation_type_or_show_slider_number": "y",
         "requiered_field": "y"
