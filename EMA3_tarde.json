@@ -6,8 +6,7 @@
         "field_type": "radio",
         "field_label": "Hoy es un día de: ",
         "select_choices_or_calculations": "0, Descanso | 1, Trabajo",
-        "requiered_field": "y",
-        "branching_logic": ""
+        "requiered_field": "y"
     },
     {
         "field_name": "ema3_ambiente_trabajo",
@@ -15,15 +14,15 @@
         "field_type":"selection",
         "field_label":"¿Sientes que hoy había un buen ambiente en el trabajo?",
         "select_choices_or_calculations": "0, En absoluto | 1, Un poco | 2, Moderadamente | 3, Bastante | 4, Mucho", 
-        "branching_logic": "1"
+        "branching_logic": "[ema3_tipo_dia] = '1'"
     }, 
     {
         "field_name": "ema3_trabajo_ahora",
         "form_name":"ema3_tarde",
         "field_type":"radio",
-        "field_label":"¿Sientes que hoy había un buen ambiente en el trabajo?",
+        "field_label":"¿Sigues trabajando ahora?",
         "select_choices_or_calculations": "0, No | 1, Si ", 
-        "branching_logic": "1"
+        "branching_logic": "[ema3_tipo_dia] = '1'"
     }, 
     {
         "field_name": "ema3_estres", 
@@ -131,8 +130,7 @@
         "field_type": "radio",
         "field_label": "¿Te ha ocurrido hoy algún contratiempo o evento negativo fuera de lo común?",
         "select_choices_or_calculations": "0, No | 1, Si",
-        "requiered_field": "y",
-        "branching_logic": ""
+        "requiered_field": "y"
     }, 
     {
 
@@ -141,7 +139,7 @@
         "field_type": "selection",
         "field_label": "¿Qué ha pasado?",
         "select_choices_or_calculations": "1, Incidencia en el aula | 2, Incidencia con un alumno/a  | 3, Incidencia con familias | 4, Incidencia con familias |5, Incidencia con equipo directivo  | 6, Problemas de organización o gestión del centro  |7, Sobrecarga laboral  | 8, Evento personal", 
-        "branching_logic": "1",
+        "branching_logic": "[ema3_incidencias] = '1'",
         "requiered_field": "y"
     }, 
     {
@@ -150,7 +148,7 @@
         "field_type":"slider",
         "field_label":"¿Qué nivel de control has sentido sobre esta situación?",
         "select_choices_or_calculations": " 1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho", 
-        "branching_logic": "1"
+        "branching_logic": "[ema3_incidencias] = '1'"
     }, 
     {
         "field_name": "ema3_nivel_malestar",
@@ -158,7 +156,7 @@
         "field_type":"slider",
         "field_label":"¿Qué nivel de malestar te ha generado esta situación?",
         "select_choices_or_calculations": " 1, Nada | 2, Muy poco | 3, Algo | 4, Bastante | 5, Mucho", 
-        "branching_logic": "1"
+        "branching_logic": "[ema3_incidencias] = '1'"
     }
 
 
