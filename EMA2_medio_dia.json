@@ -6,8 +6,7 @@
         "field_type": "radio",
         "field_label": "Hoy es un día de:",
         "select_choices_or_calculations": "0, Descanso | 1, Trabajo",
-        "requiered_field": "y",
-        "branching_logic": ""
+        "requiered_field": "y"
     },
     {
 
