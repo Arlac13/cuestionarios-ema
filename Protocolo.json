@@ -1,8 +1,9 @@
 {
     "protocols": [
         {
-            "name": "Evaluacón de la mañana",
-            "questionnaire": {
+            "name": "Evaluación de la mañana",
+            "questionnaire": 
+            {
                 "repository": "https://github.com/Arlac13/cuestionarios-ema/blob/main/EMA1_despertar.json",
                 "name": "EMA1_despertar", 
                 "avsc": "questionnaire"
