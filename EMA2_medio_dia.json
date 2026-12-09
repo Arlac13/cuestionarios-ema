@@ -15,7 +15,7 @@
         "field_type": "selection",
         "field_label": "¿Qué tarea principal estabas realizando antes de este aviso? ",
         "select_choices_or_calculations": "1, Clase | 2, Tutoría | 3, Administración / burocracia | 4, Reunión de equipo |5, Recreo / vigilancia | 6, Corrección de exámenes o trabajos |7, Preparación de clases | 8, Atención a familias | 9, Atención individual al alumnado | 10, Coordinación docente | 11, Formación | 12, Otras ",
-        "branching_logic": "1",
+        "branching_logic": "[ema2_tipo_dia] = '1'",
         "requiered_field": "y"
     }, 
     {
@@ -24,7 +24,7 @@
         "field_type": "selection",
         "field_label": "¿Qué dificultad tiene para ti esta tarea? ",
         "select_choices_or_calculations": " | 1, Muy fácil | 2, Fácil | 3, Ni fácil ni difícil | 4, Difícil | 5, Muy Difícil",
-        "branching_logic": "1"
+        "branching_logic": "[ema2_tipo_dia] = '1'"
 
     }, 
     {
@@ -33,7 +33,7 @@
         "field_type":"slider",
         "field_label":"¿Tienes que hacer esta tarea muy rápido?",
         "select_choices_or_calculations": "0, En absoluto | 1, Un poco | 2, Moderadamente | 3, Bastante | 4, Mucho", 
-        "branching_logic": "1"
+        "branching_logic": "[ema2_tipo_dia] = '1'"
     }, 
     {
         "field_name": "ema2_dificultad_decisiones",
@@ -41,7 +41,7 @@
         "field_type":"slider",
         "field_label":"¿Tienes que tomar decisiones difíciles respecto a la tarea?",
         "select_choices_or_calculations": "0, En absoluto | 1, Un poco | 2, Moderadamente | 3, Bastante | 4, Mucho", 
-        "branching_logic": "1"
+        "branching_logic": "[ema2_tipo_dia] = '1'"
     }, 
     {
         "field_name": "ema2_esconder_emociones",
@@ -49,7 +49,7 @@
         "field_type":"slider",
         "field_label":"¿Tienes que esconder tus emociones?",
         "select_choices_or_calculations": "0, En absoluto | 1, Un poco | 2, Moderadamente | 3, Bastante | 4, Mucho", 
-        "branching_logic": "1"
+        "branching_logic": "[ema2_tipo_dia] = '1'"
     },
 
 
@@ -59,7 +59,7 @@
         "field_type":"slider",
         "field_label":"¿Tienes mucha influencia sobre las decisiones que afectan a esta tarea?",
         "select_choices_or_calculations": "0, En absoluto | 1, Un poco | 2, Moderadamente | 3, Bastante | 4, Mucho", 
-        "branching_logic": "1"
+        "branching_logic": "[ema2_tipo_dia] = '1'"
     },
     {
         "field_name": "ema2_apoyo_comp",
@@ -67,7 +67,7 @@
         "field_type":"slider",
         "field_label":"¿Tienes ayuda y apoyo de tus compañeros/as?",
         "select_choices_or_calculations": "0, En absoluto | 1, Un poco | 2, Moderadamente | 3, Bastante | 4, Mucho", 
-        "branching_logic": "1"
+        "branching_logic": "[ema2_tipo_dia] = '1'"
     }, 
     {
         "field_name": "ema2_apoyo_superior",
@@ -75,7 +75,7 @@
         "field_type":"slider",
         "field_label":"¿Tienes ayuda y apoyo de tu inmediato/a superior?",
         "select_choices_or_calculations": "0, En absoluto | 1, Un poco | 2, Moderadamente | 3, Bastante | 4, Mucho", 
-        "branching_logic": "1"
+        "branching_logic": "[ema2_tipo_dia] = '1'"
     }, 
     {
         "field_name": "ema2_estres", 
